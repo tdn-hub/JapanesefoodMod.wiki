@@ -388,6 +388,27 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
     * Pot
     * Fish Paste
     
+* Wooden Bucket
+
+    ![Wooden Bucket](images/wooden_bucket.png)
+    * Oak Wood Slab * 2
+    * Oak Wood Plank * 2
+    
+* Presser
+
+    ![Presser](images/presser.png)
+    * Stick * 3
+    * Iron Ingot * 4
+    * Bucket
+    * Bowl
+    
+* Microscope
+    
+    ![Microscope](images/microscope.png)
+    * Glass * 2
+    * Iron Ingot * 2
+    * Iron Block * 2
+    
 ### Smelting
 * Clay Pot
 
