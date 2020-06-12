@@ -471,7 +471,7 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
     * Kelp
     * Radish Sprout
     
-###Identifying
+### Identifying
 * Acetic Acid Bacteria
 
     ![Acetic Acid Bacteria](images/acetic_acid_bacteria.png)
