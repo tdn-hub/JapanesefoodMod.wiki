@@ -424,3 +424,49 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
 
     ![Negima](images/yaki_negima.png)
     * Raw Negima
+    
+### Fermenting
+* Miso
+
+    ![Miso](images/miso.png)
+    * Yeast Cell
+    * Boiled Soy Beans
+    * Salt
+    
+* Unrefined Sake
+
+    ![Unrefined Sake](images/sake.png)
+    * Yeast Cell
+    * Water
+    * Rice
+    
+* Unrefined Soy Sauce
+    
+    ![Unrefined Soy Sauce](images/soy_sauce.png)
+    * Yeast Cell
+    * Water
+    * Salt
+    * Boiled Soy Beans
+    * Wheat
+    
+* Unrefined Mirin
+
+    ![Unrefined Mirin](images/mirin.png)
+    * Yeast Cell
+    * Rice
+    * Sake
+    
+* Vinegar
+
+    ![Vinegar](images/vinegar.png)
+    * Acetic Acid Bacteria
+    * Sake
+    
+* Pickled Radish
+
+    ![Pickled Radish](images/takuan.png)
+    * Rice
+    * Sugar
+    * Salt
+    * Kelp
+    * Radish Sprout
