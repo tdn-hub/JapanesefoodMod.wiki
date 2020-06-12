@@ -353,3 +353,19 @@ Here's a list of recipes that will be added with this mod.
     ![Tsumire](images/tsumire.png)
     * Pot
     * Fish Paste
+    
+### Smelting
+* Clay Pot
+
+    ![Clay Pot](images/clay_pot.png)
+    * Clay Pot before Heating
+    
+* Yakitori
+
+    ![Yakitori](images/yakitori.png)
+    * Skewered Chicken
+    
+* Negima
+
+    ![Negima](images/yaki_negima.png)
+    * Raw Negima
