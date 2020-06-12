@@ -470,3 +470,16 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
     * Salt
     * Kelp
     * Radish Sprout
+    
+###Identifying
+* Acetic Acid Bacteria
+
+    ![Acetic Acid Bacteria](images/acetic_acid_bacteria.png)
+    * Glass Bottle
+    * Apple
+    
+* Yeast Cell
+
+    ![Yeast Cell](images/yeast_cell.png)
+    * Glass Bottle
+    * Rice
