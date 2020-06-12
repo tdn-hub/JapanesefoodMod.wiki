@@ -1,5 +1,39 @@
 Here's a list of recipes that will be added with this mod.
 
+### Tag
+If a tag is in the recipe, then all items within that tag can be ingredients.
+
+* Water
+
+    ![Water](images/water.png)
+    * Water Bucket
+    * Cup with Water
+    
+* Salt
+
+    ![Salt](images/salts.png)
+    * Salt
+    * Rock Salt
+    
+* Broth Ingredients
+
+    ![Broth Ingredients](images/broth_ingredients.png)
+    * Kelp
+    * Brown Mushroom
+    * All Fish
+    
+* Fish Pate Ingredients
+
+    ![Fish Pate Ingredients](images/fish_paste_ingredients.png)
+    * Cod
+    * Mackerel
+
+* Fleshes
+    
+    ![Fleshes](images/fleshes.png)
+    * All Meat
+    * All Fish
+    
 ### Crafting
 * Recipe Book
 
