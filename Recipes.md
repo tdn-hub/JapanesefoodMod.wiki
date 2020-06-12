@@ -483,3 +483,10 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
     ![Yeast Cell](images/yeast_cell.png)
     * Glass Bottle
     * Rice
+    
+### Pressing
+* Cooking Oil
+
+    ![Cooking Oil](images/cooking_oil.png)
+    * Fleshes
+    * Glass Bottle
