@@ -2,7 +2,7 @@ Here's a list of recipes that will be added with this mod.
 
 ---
 
-###Links
+### Links
 * [Tag](#taga-nametaga)
 * [Crafting](#craftinga-namecraftinga)
 * [Smelting](#smeltinga-namesmeltinga)
