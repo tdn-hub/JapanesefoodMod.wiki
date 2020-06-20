@@ -1,6 +1,16 @@
 Here's a list of recipes that will be added with this mod.
 
-### Tag
+---
+###Links
+* [Tag](#taga-nametaga)
+* [Crafting](#craftinga-namecraftinga)
+* [Smelting](#smeltinga-namesmeltinga)
+* [Fermenting](#fermentinga-namefermentinga)
+* [Identifying](#identifyinga-nameidentifyinga)
+* [Pressing](#pressinga-namepressinga)
+---
+
+### Tag<a name="tag"></a>
 If a tag is in the recipe, then all items within that tag can be ingredients.
 
 * Water
@@ -34,7 +44,7 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
     * All Meat
     * All Fish
     
-### Crafting
+### Crafting<a name="crafting"></a>
 * Recipe Book
 
   ![Recipe Book](images/jpfood_recipes.png)
@@ -409,7 +419,7 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
     * Iron Ingot * 2
     * Iron Block * 2
     
-### Smelting
+### Smelting<a name="smelting"></a>
 * Clay Pot
 
     ![Clay Pot](images/clay_pot.png)
@@ -425,7 +435,7 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
     ![Negima](images/yaki_negima.png)
     * Raw Negima
     
-### Fermenting
+### Fermenting<a name="fermenting"></a>
 * Miso
 
     ![Miso](images/miso.png)
@@ -471,7 +481,7 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
     * Kelp
     * Radish Sprout
     
-### Identifying
+### Identifying<a name="identifying"></a>
 * Acetic Acid Bacteria
 
     ![Acetic Acid Bacteria](images/acetic_acid_bacteria.png)
@@ -484,7 +494,7 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
     * Glass Bottle
     * Rice
     
-### Pressing
+### Pressing<a name="pressing"></a>
 * Cooking Oil
 
     ![Cooking Oil](images/cooking_oil.png)
