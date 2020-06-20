@@ -22,7 +22,7 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
     * Brown Mushroom
     * All Fish
     
-* Fish Pate Ingredients
+* Fish Paste Ingredients
 
     ![Fish Pate Ingredients](images/fish_paste_ingredients.png)
     * Cod
