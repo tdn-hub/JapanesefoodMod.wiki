@@ -3,12 +3,12 @@ Here's a list of recipes that will be added with this mod.
 ---
 
 ### Links
-* [Tag](#taga-nametaga)
-* [Crafting](#craftinga-namecraftinga)
-* [Smelting](#smeltinga-namesmeltinga)
-* [Fermenting](#fermentinga-namefermentinga)
-* [Identifying](#identifyinga-nameidentifyinga)
-* [Pressing](#pressinga-namepressinga)
+* [Tag](#tag)
+* [Crafting](#crafting)
+* [Smelting](#smelting)
+* [Fermenting](#fermenting)
+* [Identifying](#identifying)
+* [Pressing](#pressing)
 
 ---
 
