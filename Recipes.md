@@ -1,6 +1,7 @@
 Here's a list of recipes that will be added with this mod.
 
 ---
+
 ###Links
 * [Tag](#taga-nametaga)
 * [Crafting](#craftinga-namecraftinga)
@@ -8,6 +9,7 @@ Here's a list of recipes that will be added with this mod.
 * [Fermenting](#fermentinga-namefermentinga)
 * [Identifying](#identifyinga-nameidentifyinga)
 * [Pressing](#pressinga-namepressinga)
+
 ---
 
 ### Tag<a name="tag"></a>
