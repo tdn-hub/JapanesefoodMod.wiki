@@ -637,10 +637,12 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
     * Raw Negima
     
 * Rice Cracker
+
     ![](images/rice_cracker_baked.png)
     * Rice Cracker Dough
     
 * Roasted Rice Cake
+
     ![](images/roasted_rice_cake.png)
     * Rice Cake
     
