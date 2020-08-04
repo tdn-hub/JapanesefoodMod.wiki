@@ -23,6 +23,7 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
     * Cup with Water
     
 * Milk
+
     ![Milk](images/milk.png)
     * Milk Bucket
     * Cup with Milk
@@ -78,11 +79,13 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
     * Iron Ingot * 2
 
 * Rolling Pin
+
     ![](images/rollinig_pin.png)
     * Stick * 2
     * Planks
     
 * Pestle
+
     ![](images/pestle.png)
     * Oak Plank
     * Stick * 3
@@ -417,6 +420,7 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
     * Fish Paste
     
 * Menma
+
     ![Menma](images/menma.png)
     * Pot
     * Water
@@ -425,6 +429,7 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
     * Sugar
 
 * Noodle
+
     ![Noodle](images/noodle.png)
     * Rolling Pin
     * Water
@@ -434,6 +439,7 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
     * Flour
 
 * Soy Sauce Ramen Soup
+
     ![Soy Sauce Ramen Soup](images/soy_sauce_soup.png)
     * Pot
     * Water
@@ -442,6 +448,7 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
     * Broth
 
 * Pork Bone Ramen Soup
+
     ![](images/pork_bone_soup.png)
     * Pot
     * Water
@@ -449,6 +456,7 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
     * Leek
     
 * Salt Ramen Soup
+
     ![](images/salt_soup.png)
     * Pot
     * Water
@@ -456,6 +464,7 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
     * Salt
     
 * Miso Ramen Soup
+
     ![](images/miso_ramen_soup.png)
     * Pot
     * Water
@@ -463,6 +472,7 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
     * Miso
     
 * Soy Sauce Ramen
+
     ![](images/soy_sauce_ramen.png)
     * Noodle
     * Soy Sauce Ramen Soup
@@ -472,6 +482,7 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
     * Cooked Porkchop
 
 * Pork Bone Ramen
+
     ![](images/pork_bone_ramen.png)
     * Noodle
     * Pork Bone Ramen Soup
@@ -480,6 +491,7 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
     * Cooked Porkchop
     
 * Salt Ramen
+
     ![](images/salt_ramen.png)
     * Noodle
     * Salt Ramen Soup
@@ -488,6 +500,7 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
     * Cooked Porkchop
     
 * Miso Ramen
+
     ![](images/miso_ramen.png)
     * Noodle
     * Miso Ramen Soup
@@ -496,17 +509,20 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
     * Cooked Porkchop
 
 * Tofu
+
     ![](images/tofu.png)
     * Bittern
     * Soy Milk
     
 * Fried Tofu
+
     ![](images/fried_tofu.png)
     * Pot
     * Cooking Oil
     * Tofu
     
 * Mashed Sweet Bean Paste
+
     ![](images/mashed_sweet_bean_paste.png)
     * Water
     * Pot
@@ -515,6 +531,7 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
     * Sugar
     
 * Imagawa-yaki
+
     ![](images/imagawa_yaki.png)
     * Flour
     * Mashed Sweet Bean Paste
@@ -524,12 +541,14 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
     * Baking Soda
     
 * Rice Cake
+
     ![](images/rice_cake.png)
     * Pestle
     * Water
     * Rice
     
 * Manju
+
     ![](images/manju.png)
     * Water
     * Flour
@@ -538,6 +557,7 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
     * Mashed Sweet Bean Paste
     
 * Oshiruko
+
     ![](images/sweet_bean_soup_with_rice_cake.png)
     * Pot
     * Water
@@ -545,25 +565,30 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
     * Roasted Rice Cake
     
 * Rice Cracker Dough
+
     ![](images/rice_cracker.png)
     * Water
     * Rice Flour
     
 * Soy Sauce Rice Cracker
+
     ![](images/soy_sauce_rice_cracker.png)
     * Rice Cracker * 8
     * Soy Sauce
     
 * Shaved Ice
+
     ![](images/shaved_ice.png)
     * Ice
     
 * Sweet Bean Bun
+
     ![](images/sweet_bean_bun.png)
     * Mashed Sweet Bean Paste
     * Wheat * 3
     
 * Rice Dumpling
+
     ![](images/rice_dumpling.png)
     * Water
     * Rice Flour
@@ -590,6 +615,7 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
     * Iron Block * 2
     
 * Salt Making Cauldron
+
     ![Salt Making Cauldron](images/salt_making_cauldron.png)
     * Cauldron
     * Campfire
@@ -686,5 +712,6 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
     
 ### Salt Making<a name="salt_making"></a>
 * Salt and Bittern
+
     ![](images/salt_and_bittern.png)
     * Water
