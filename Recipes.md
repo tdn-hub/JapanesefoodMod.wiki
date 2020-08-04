@@ -9,6 +9,7 @@ Here's a list of recipes that will be added with this mod.
 * [Fermenting](#fermenting)
 * [Identifying](#identifying)
 * [Pressing](#pressing)
+* [Salt Making](#salt_making)
 
 ---
 
@@ -20,6 +21,11 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
     ![Water](images/water.png)
     * Water Bucket
     * Cup with Water
+    
+* Milk
+    ![Milk](images/milk.png)
+    * Milk Bucket
+    * Cup with Milk
     
 * Salt
 
@@ -70,6 +76,16 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
     ![Japanese Knife](images/japanese_knife.png)   
     * Stick
     * Iron Ingot * 2
+
+* Rolling Pin
+    ![](images/rollinig_pin.png)
+    * Stick * 2
+    * Planks
+    
+* Pestle
+    ![](images/pestle.png)
+    * Oak Plank
+    * Stick * 3
     
 * Tyawan
 
@@ -107,7 +123,7 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
     * Water
     * Potato
     
-* Salt
+* Salt ( old version )
     
     ![Salt](images/salt.png)
     * Water
@@ -210,7 +226,7 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
     * Broth
     * Mirin
     
-* Karaage
+* Kara-age
     
     ![Karaage](images/fried_chicken.png)
     * Soy Sauce
@@ -257,7 +273,7 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
     * Batter
     * Cooking Oil
     
-* Fugusashi
+* Fugu-sashi
 
     ![Fugusashi](images/fugusashi.png)
     * Japanese Knife
@@ -400,6 +416,158 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
     * Pot
     * Fish Paste
     
+* Menma
+    ![Menma](images/menma.png)
+    * Pot
+    * Water
+    * Bamboo shoots
+    * Soy Sauce
+    * Sugar
+
+* Noodle
+    ![Noodle](images/noodle.png)
+    * Rolling Pin
+    * Water
+    * Baking Soda
+    * Salt
+    * Egg
+    * Flour
+
+* Soy Sauce Ramen Soup
+    ![Soy Sauce Ramen Soup](images/soy_sauce_soup.png)
+    * Pot
+    * Water
+    * Soy Sauce
+    * Cooking Oil
+    * Broth
+
+* Pork Bone Ramen Soup
+    ![](images/pork_bone_soup.png)
+    * Pot
+    * Water
+    * Pork Bone
+    * Leek
+    
+* Salt Ramen Soup
+    ![](images/salt_soup.png)
+    * Pot
+    * Water
+    * Broth
+    * Salt
+    
+* Miso Ramen Soup
+    ![](images/miso_ramen_soup.png)
+    * Pot
+    * Water
+    * Broth
+    * Miso
+    
+* Soy Sauce Ramen
+    ![](images/soy_sauce_ramen.png)
+    * Noodle
+    * Soy Sauce Ramen Soup
+    * Nori
+    * Boiled Egg
+    * Leek
+    * Cooked Porkchop
+
+* Pork Bone Ramen
+    ![](images/pork_bone_ramen.png)
+    * Noodle
+    * Pork Bone Ramen Soup
+    * Boiled Egg
+    * Leek
+    * Cooked Porkchop
+    
+* Salt Ramen
+    ![](images/salt_ramen.png)
+    * Noodle
+    * Salt Ramen Soup
+    * Menma
+    * Leek
+    * Cooked Porkchop
+    
+* Miso Ramen
+    ![](images/miso_ramen.png)
+    * Noodle
+    * Miso Ramen Soup
+    * Kamaboko
+    * Leek
+    * Cooked Porkchop
+
+* Tofu
+    ![](images/tofu.png)
+    * Bittern
+    * Soy Milk
+    
+* Fried Tofu
+    ![](images/fried_tofu.png)
+    * Pot
+    * Cooking Oil
+    * Tofu
+    
+* Mashed Sweet Bean Paste
+    ![](images/mashed_sweet_bean_paste.png)
+    * Water
+    * Pot
+    * Boiled Sweet Beans
+    * Salt
+    * Sugar
+    
+* Imagawa-yaki
+    ![](images/imagawa_yaki.png)
+    * Flour
+    * Mashed Sweet Bean Paste
+    * Milk
+    * Egg
+    * Sugar
+    * Baking Soda
+    
+* Rice Cake
+    ![](images/rice_cake.png)
+    * Pestle
+    * Water
+    * Rice
+    
+* Manju
+    ![](images/manju.png)
+    * Water
+    * Flour
+    * Sugar
+    * Baking Soda
+    * Mashed Sweet Bean Paste
+    
+* Oshiruko
+    ![](images/sweet_bean_soup_with_rice_cake.png)
+    * Pot
+    * Water
+    * Mashed Sweet Bean Paste
+    * Roasted Rice Cake
+    
+* Rice Cracker Dough
+    ![](images/rice_cracker.png)
+    * Water
+    * Rice Flour
+    
+* Soy Sauce Rice Cracker
+    ![](images/soy_sauce_rice_cracker.png)
+    * Rice Cracker * 8
+    * Soy Sauce
+    
+* Shaved Ice
+    ![](images/shaved_ice.png)
+    * Ice
+    
+* Sweet Bean Bun
+    ![](images/sweet_bean_bun.png)
+    * Mashed Sweet Bean Paste
+    * Wheat * 3
+    
+* Rice Dumpling
+    ![](images/rice_dumpling.png)
+    * Water
+    * Rice Flour
+    
 * Wooden Bucket
 
     ![Wooden Bucket](images/wooden_bucket.png)
@@ -421,6 +589,11 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
     * Iron Ingot * 2
     * Iron Block * 2
     
+* Salt Making Cauldron
+    ![Salt Making Cauldron](images/salt_making_cauldron.png)
+    * Cauldron
+    * Campfire
+    
 ### Smelting<a name="smelting"></a>
 * Clay Pot
 
@@ -436,6 +609,14 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
 
     ![Negima](images/yaki_negima.png)
     * Raw Negima
+    
+* Rice Cracker
+    ![](images/rice_cracker_baked.png)
+    * Rice Cracker Dough
+    
+* Roasted Rice Cake
+    ![](images/roasted_rice_cake.png)
+    * Rice Cake
     
 ### Fermenting<a name="fermenting"></a>
 * Miso
@@ -502,3 +683,8 @@ If a tag is in the recipe, then all items within that tag can be ingredients.
     ![Cooking Oil](images/cooking_oil.png)
     * Fleshes
     * Glass Bottle
+    
+### Salt Making<a name="salt_making"></a>
+* Salt and Bittern
+    ![](images/salt_and_bittern.png)
+    * Water
