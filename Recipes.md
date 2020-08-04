@@ -1,4 +1,5 @@
 Here's a list of recipes that will be added with this mod.
+The size of the image is uneven, but I'll fix it when I'm ready.
 
 ---
 
